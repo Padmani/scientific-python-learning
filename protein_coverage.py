@@ -15,3 +15,5 @@ assert calculate_percentage(500, -20)== "Invalid input"
 assert calculate_percentage(-100, 50)== "Invalid input"
 assert calculate_percentage(500, 0)== 0.0
 assert calculate_percentage(500, 500)== 100.0
+
+print("All tests passed")
