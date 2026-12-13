@@ -1,0 +1,20 @@
+proteins = [(500, 400), (0, 0), (200, 250), (500, -20), (-100, 50), (500, 0), (500, 500)]
+
+def calculate_percentage(total, observed):
+    if total <= 0 or observed < 0:
+        return "Invalid input"
+    elif observed > total:
+        return "Invalid input"
+    else:
+        return (observed / total) * 100
+
+number = 1
+
+for protein in proteins:
+    total = protein[0]
+    observed = protein[1]
+
+    results = calculate_percentage(total, observed)
+    print(f"Protein {number} percentage {results}")
+
+    number = number+1
